@@ -1,0 +1,10 @@
+test_id,group,n,mean_hours
+T2,weekday,2539,25.83
+T2,weekend,953,26.69
+T3,agents_hours_before,30,27.76
+T3,agents_hours_after,30,25.3
+T3,mean_difference_before_minus_after,30,2.47
+T4,Bengaluru,602,23.55
+T4,Delhi,651,25.84
+T4,Hyderabad,397,30.12
+T4,Mumbai,571,25.83
